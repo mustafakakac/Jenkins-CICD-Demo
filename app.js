@@ -2,7 +2,7 @@ const http = require("http");
 
 const APP_INFO = {
   app: "jenkins-demo-app",
-  version: "1.0.0"
+  version: "2.0.0"
 };
 
 function requestHandler(req, res) {
